@@ -18,7 +18,7 @@ function calculateBMI() {
     if (bmi < 18.5)
         category = "Underweight";
     else if (bmi < 25)
-        category = "Normal Weight";
+        category = "Normal weight";
     else if (bmi < 30)
         category = "Overweight";
     else
